@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "L4_EX"
+rootProject.name = "ShoppingListRoom"
 include(":app")
